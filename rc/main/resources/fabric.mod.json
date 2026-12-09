@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "fao-addon",
+  "name": "FAO Addon",
+  "version": "1.0.0",
+  "description": "FAO 彗星附加插件，适配 26.1.2",
+  "authors": ["xiaojiangMC"],
+  "entrypoints": {
+    "meteor": ["com.fao.addon.FaoAddon"]
+  },
+  "mixins": [],
+  "depends": {
+    "fabric": "*",
+    "minecraft": ">=26.1.2",
+    "meteor-client": "*"
+  }
+}
